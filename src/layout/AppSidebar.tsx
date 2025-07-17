@@ -13,8 +13,9 @@ import {
   PieChartIcon,
   PlugInIcon,
   TableIcon,
-  UserCircleIcon,
+
 } from "../icons";
+import { FaBox, FaTachometerAlt } from 'react-icons/fa';
 import { useSidebar } from "../context/SidebarContext";
 import SidebarWidget from "./SidebarWidget";
 
@@ -27,20 +28,26 @@ type NavItem = {
 
 const navItems: NavItem[] = [
   {
-    icon: <GridIcon />,
+    icon: <FaTachometerAlt className="text-gray-400 " />,
     name: "Dashboard",
-    subItems: [{ name: "Ecommerce", path: "/", pro: false }],
+    subItems: [{ name: "Dashboard", path: "/", pro: false }],
+  },
+  {
+    icon: <GridIcon />,
+    name: "Category",
+    path: "/category",
+  },
+  {
+    icon: <FaBox  className="text-gray-400"/>,
+    name: "Items",
+    path: "/items",
   },
   {
     icon: <CalenderIcon />,
     name: "Calendar",
     path: "/calendar",
   },
-  {
-    icon: <UserCircleIcon />,
-    name: "User Profile",
-    path: "/profile",
-  },
+  
   {
     name: "Forms",
     icon: <ListIcon />,
