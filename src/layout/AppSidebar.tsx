@@ -30,7 +30,8 @@ const navItems: NavItem[] = [
   {
     icon: <FaTachometerAlt className="text-gray-400 " />,
     name: "Dashboard",
-    subItems: [{ name: "Dashboard", path: "/", pro: false }],
+    path:"/", 
+    // subItems: [{ name: "Dashboard", path: "/", pro: false }],
   },
   {
     icon: <GridIcon />,

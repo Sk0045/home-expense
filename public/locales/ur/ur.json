@@ -1,0 +1,41 @@
+{
+    "dashboard":{
+        "total_expense":"کل خرچ",
+        "total_income":"کل آمدنی",
+        "money_left":"پیسے رہ گئے۔",
+        "total_saving":"کل بچت",
+        "total_bills_paid":"ادا کیے گئے کل بل",
+        "total_purchases":"کل خریداریاں",
+        "debit_owed":"ڈیبٹ واجب الادا",
+        "debit_given":"قرض دیا گیا۔"
+        
+    },
+    "monthly_expense":{
+        "monthly_expense":"ماہانہ خرچہ",
+        "view_more":"مزید دیکھیں",
+        "delete":"حذف کریں۔"
+    },
+    "statistics":{
+        "statistics":"شماریات",
+        "target":"ہدف جو آپ نے ہر مہینے کے لیے مقرر کیا ہے۔"
+    },
+    "recent_expense":{
+        "recent_expense":"حالیہ اخراجات",
+        "filter":"فلٹر",
+        "see_all":"سب دیکھیں",
+        "product":"مصنوعات",
+        "price":"قیمت",
+        "category":"زمرہ"
+    },
+    "monthly_target":{
+        "monthly_target":"ماہانہ ہدف",
+        "target":"ہدف جو آپ نے ہر مہینے کے لیے مقرر کیا ہے۔",
+        "view":"مزید دیکھیں",
+        "delete":" حذف کریں۔",
+        "hold":"آپ آج PKR 3,287 خرچ کرتے ہیں، یہ پچھلے مہینے سے زیادہ ہے۔ پیسے پکڑو!",
+        "target_up":"ہدف",
+        "target_left":"پیسے رہ گئے۔",
+        "today":"آج"
+    }
+
+}

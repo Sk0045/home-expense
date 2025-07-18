@@ -1,0 +1,39 @@
+{
+    "dashboard":{
+        "total_expense":"Total Expense",
+        "total_income":"Total Income",
+        "money_left":"Money Left",
+        "total_saving":"Total Saving",
+        "total_bills_paid":"Total Bills Paid",
+        "total_purchases":"Total Purchases",
+        "debit_owed":"Debt Owed",
+        "debit_given":"Debt Given"
+    },
+    "monthly_expense":{
+        "monthly_expense":"Monthly Expense",
+        "view_more":"View More",
+        "delete":"Delete"
+    },
+    "statistics":{
+        "statistics":"Statistics",
+        "target":"Target you’ve set for each month"
+    },
+    "recent_expense":{
+        "recent_expense":"Recent Expense",
+        "filter":"Filter",
+        "see_all":"See all",
+        "product":"Products",
+        "price":"Price",
+        "category":"Category"
+    },
+    "monthly_target":{
+        "monthly_target":"Monthly Target",
+        "target":"Target you’ve set for each month",
+        "view":"View More",
+        "delete":" Delete",
+        "hold":"You Expense PKR 3,287 today, it's higher than last month. Keep hold on money!",
+        "target_up":"Target",
+        "target_left":"Money Left",
+        "today":"Today"
+    }
+}
