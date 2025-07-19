@@ -1,23 +1,22 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Link, useLocation } from "react-router";
+import { Pencil } from "lucide-react";
+
 
 // Assume these icons are imported from an icon library
 import {
-  BoxCubeIcon,
+  
   CalenderIcon,
   ChevronDownIcon,
-  GridIcon,
   HorizontaLDots,
-  ListIcon,
-  PageIcon,
   PieChartIcon,
   PlugInIcon,
-  TableIcon,
 
 } from "../icons";
-import { FaBox, FaTachometerAlt } from 'react-icons/fa';
+import { FaBox, FaCreditCard, FaTachometerAlt, FaWallet } from 'react-icons/fa';
 import { useSidebar } from "../context/SidebarContext";
 import SidebarWidget from "./SidebarWidget";
+import { useTranslation } from "react-i18next";
 
 type NavItem = {
   name: string;
@@ -26,81 +25,66 @@ type NavItem = {
   subItems?: { name: string; path: string; pro?: boolean; new?: boolean }[];
 };
 
-const navItems: NavItem[] = [
+
+
+
+
+const AppSidebar: React.FC = () => {
+  const {t} = useTranslation()
+  const othersItems: NavItem[] = [
+  {
+    icon: <PieChartIcon />,
+    name: t("dashboard.chart"),
+    subItems: [
+      { name: t("dashboard.line_chart"), path: "/line-chart", pro: false },
+      { name: t("dashboard.bar_chart"), path: "/bar-chart", pro: false },
+    ],
+  },
+
+  {
+    icon: <PlugInIcon />,
+    name: t("dashboard.auth"),
+    subItems: [
+      { name: t("dashboard.signin"), path: "/signin", pro: false },
+      { name: t("dashboard.signup"), path: "/signup", pro: false },
+    ],
+  },
+];
+
+  const navItems: NavItem[] = [
   {
     icon: <FaTachometerAlt className="text-gray-400 " />,
-    name: "Dashboard",
+    name: t("appside.dashboard"),
     path:"/", 
     // subItems: [{ name: "Dashboard", path: "/", pro: false }],
   },
   {
-    icon: <GridIcon />,
-    name: "Category",
-    path: "/category",
-  },
-  {
-    icon: <FaBox  className="text-gray-400"/>,
-    name: "Items",
+    icon: <FaBox  className="text-gray-500"/>,
+    name: t("appside.items"),
     path: "/items",
   },
   {
-    icon: <CalenderIcon />,
-    name: "Calendar",
-    path: "/calendar",
+    icon: <Pencil size={18} />,
+    name: t("appside.edit_goal"),
+    path: "/editgoal",
+  },
+  {
+    icon: <FaWallet className=""/>,
+    name: t("appside.expense"),
+    path: "/expense",
   },
   
   {
-    name: "Forms",
-    icon: <ListIcon />,
-    subItems: [{ name: "Form Elements", path: "/form-elements", pro: false }],
+    icon: <FaCreditCard className="w-6 h-6" />,
+    name: t("appside.debt"),
+    path: "/debt ",
   },
   {
-    name: "Tables",
-    icon: <TableIcon />,
-    subItems: [{ name: "Basic Tables", path: "/basic-tables", pro: false }],
-  },
-  {
-    name: "Pages",
-    icon: <PageIcon />,
-    subItems: [
-      { name: "Blank Page", path: "/blank", pro: false },
-      { name: "404 Error", path: "/error-404", pro: false },
-    ],
-  },
+    icon: <CalenderIcon />,
+    name: t("appside.calender"),
+    path: "/calendar",
+  }
 ];
-
-const othersItems: NavItem[] = [
-  {
-    icon: <PieChartIcon />,
-    name: "Charts",
-    subItems: [
-      { name: "Line Chart", path: "/line-chart", pro: false },
-      { name: "Bar Chart", path: "/bar-chart", pro: false },
-    ],
-  },
-  {
-    icon: <BoxCubeIcon />,
-    name: "UI Elements",
-    subItems: [
-      { name: "Alerts", path: "/alerts", pro: false },
-      { name: "Avatar", path: "/avatars", pro: false },
-      { name: "Badge", path: "/badge", pro: false },
-      { name: "Buttons", path: "/buttons", pro: false },
-      { name: "Images", path: "/images", pro: false },
-      { name: "Videos", path: "/videos", pro: false },
-    ],
-  },
-  {
-    icon: <PlugInIcon />,
-    name: "Authentication",
-    subItems: [
-      { name: "Sign In", path: "/signin", pro: false },
-      { name: "Sign Up", path: "/signup", pro: false },
-    ],
-  },
-];
-
-const AppSidebar: React.FC = () => {
   const { isExpanded, isMobileOpen, isHovered, setIsHovered } = useSidebar();
   const location = useLocation();
 

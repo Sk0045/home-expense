@@ -18,8 +18,11 @@ import Blank from "./pages/Blank";
 import AppLayout from "./layout/AppLayout";
 import { ScrollToTop } from "./components/common/ScrollToTop";
 import Home from "./pages/Dashboard/Home";
-import Category from "./components/Category/Category";
 import Items from "./components/Items/Items";
+// import Expense from "./components/Expense/Expense";
+import Debt from "./components/Debt/Debt";
+import HomeExpense from "./components/Expense/Expense";
+import UserGoals from "./components/UserProfile/UserGoals";
 
 
 export default function App() {
@@ -32,8 +35,10 @@ export default function App() {
           <Route element={<AppLayout />}>
             <Route index path="/" element={<Home />} />
             {/* Others Page */}
+            <Route path="/expense" element={<HomeExpense />} />
+            <Route path="/editgoal" element={<UserGoals />} />
+            <Route path="/debt" element={<Debt />} />
             <Route path="/items" element={<Items />} />
-            <Route path="/category" element={<Category />} />
             <Route path="/profile" element={<UserProfiles />} />
             <Route path="/calendar" element={<Calendar />} />
             <Route path="/blank" element={<Blank />} />

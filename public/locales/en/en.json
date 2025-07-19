@@ -1,39 +1,99 @@
 {
-    "dashboard":{
-        "total_expense":"Total Expense",
-        "total_income":"Total Income",
-        "money_left":"Money Left",
-        "total_saving":"Total Saving",
-        "total_bills_paid":"Total Bills Paid",
-        "total_purchases":"Total Purchases",
-        "debit_owed":"Debt Owed",
-        "debit_given":"Debt Given"
+    "dashboard": {
+        "total_expense": "Total Expense",
+        "total_income": "Total Income",
+        "money_left": "Money Left",
+        "total_saving": "Total Saving",
+        "total_bills_paid": "Total Bills Paid",
+        "total_purchases": "Total Purchases",
+        "debit_owed": "Debt Owed",
+        "debit_given": "Debt Given",
+        "chart": "Charts",
+        "line_chart": "Line Chart",
+        "bar_chart": "Bar Chart",
+        "auth": "Authentication",
+        "signin": "Sign In",
+        "signup": "Sign Up"
     },
-    "monthly_expense":{
-        "monthly_expense":"Monthly Expense",
-        "view_more":"View More",
-        "delete":"Delete"
+    "monthly_expense": {
+        "monthly_expense": "Monthly Expense",
+        "view_more": "View More",
+        "delete": "Delete"
     },
-    "statistics":{
-        "statistics":"Statistics",
-        "target":"Target you’ve set for each month"
+    "statistics": {
+        "statistics": "Statistics",
+        "target": "Target you’ve set for each month"
     },
-    "recent_expense":{
-        "recent_expense":"Recent Expense",
-        "filter":"Filter",
-        "see_all":"See all",
-        "product":"Products",
-        "price":"Price",
-        "category":"Category"
+    "recent_expense": {
+        "recent_expense": "Recent Expense",
+        "filter": "Filter",
+        "see_all": "See all",
+        "product": "Products",
+        "price": "Price",
+        "category": "Category"
     },
-    "monthly_target":{
-        "monthly_target":"Monthly Target",
-        "target":"Target you’ve set for each month",
-        "view":"View More",
-        "delete":" Delete",
-        "hold":"You Expense PKR 3,287 today, it's higher than last month. Keep hold on money!",
-        "target_up":"Target",
-        "target_left":"Money Left",
-        "today":"Today"
+    "monthly_target": {
+        "monthly_target": "Monthly Target",
+        "target": "Target you’ve set for each month",
+        "view": "View More",
+        "delete": " Delete",
+        "hold": "You Expense PKR 3,287 today, it's higher than last month. Keep hold on money!",
+        "target_up": "Target",
+        "target_left": "Money Left",
+        "today": "Today"
+    },
+    "appside": {
+        "dashboard": "dashboard",
+        "items": "Items",
+        "edit_goal": "Edit Goals",
+        "expense": "Expense",
+        "debt": "Debt",
+        "calender": "Calender"
+    },
+    "items": {
+        "heading": "Home Expense Items",
+        "groceries": "Groceries",
+        "electricity_bill": "Electricity Bill",
+        "water_bill": "Water Bill",
+        "internet": "Internet",
+        "rent": "Rent",
+        "gas_cylinder": "Gas Cylinder",
+        "cleaning_supplies": "Cleaning Supplies",
+        "maintenance": "Maintenance"
+    },
+    "edit_goals": {
+        "user_goal": "User Goals",
+        "current_money": "Current Money",
+        "money_target": "Money Target",
+        "add": "Add",
+        "no_goal": "No goals added yet",
+        "current": "Current",
+        "target": "Target",
+        "other_goal": "Other Home Goals"
+    },
+    "Expense": {
+        "daily_expense": "Daily Expenses",
+        "add": "Add Expense",
+        "date": "Date",
+        "item": "Item",
+        "category": "Category",
+        "amount": "Amount",
+        "no": "No expenses added yet.",
+        "add_new": "Add New Expense",
+        "cancel": "Cancel",
+        "add_btn": "Add Expense",
+        "recent_month": "Recent Expenses of This Month",
+        "no_recent": "No recent expenses",
+        "month": "This Month",
+        "N": " N/A"
+    },
+    "Debt": {
+        "debt": "Debt Tracker",
+        "add": "Add Debt",
+        "history": "",
+        "name": "Name",
+        "amount": "Amount",
+        "type": "Type",
+        "date": "Date"
     }
 }

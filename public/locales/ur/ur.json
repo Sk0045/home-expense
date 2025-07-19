@@ -1,41 +1,90 @@
 {
-    "dashboard":{
-        "total_expense":"کل خرچ",
-        "total_income":"کل آمدنی",
-        "money_left":"پیسے رہ گئے۔",
-        "total_saving":"کل بچت",
-        "total_bills_paid":"ادا کیے گئے کل بل",
-        "total_purchases":"کل خریداریاں",
-        "debit_owed":"ڈیبٹ واجب الادا",
-        "debit_given":"قرض دیا گیا۔"
-        
-    },
-    "monthly_expense":{
-        "monthly_expense":"ماہانہ خرچہ",
-        "view_more":"مزید دیکھیں",
-        "delete":"حذف کریں۔"
-    },
-    "statistics":{
-        "statistics":"شماریات",
-        "target":"ہدف جو آپ نے ہر مہینے کے لیے مقرر کیا ہے۔"
-    },
-    "recent_expense":{
-        "recent_expense":"حالیہ اخراجات",
-        "filter":"فلٹر",
-        "see_all":"سب دیکھیں",
-        "product":"مصنوعات",
-        "price":"قیمت",
-        "category":"زمرہ"
-    },
-    "monthly_target":{
-        "monthly_target":"ماہانہ ہدف",
-        "target":"ہدف جو آپ نے ہر مہینے کے لیے مقرر کیا ہے۔",
-        "view":"مزید دیکھیں",
-        "delete":" حذف کریں۔",
-        "hold":"آپ آج PKR 3,287 خرچ کرتے ہیں، یہ پچھلے مہینے سے زیادہ ہے۔ پیسے پکڑو!",
-        "target_up":"ہدف",
-        "target_left":"پیسے رہ گئے۔",
-        "today":"آج"
-    }
-
+  "dashboard": {
+    "total_expense": "کل اخراجات",
+    "total_income": "کل آمدنی",
+    "money_left": "باقی رقم",
+    "total_saving": "کل بچت",
+    "total_bills_paid": "کل بل ادا کیے گئے",
+    "total_purchases": "کل خریداری",
+    "debit_owed": "ادھار واجب الادا",
+    "debit_given": "دی گئی رقم (ادھار)",
+    "chart": "چارٹ",
+    "line_chart": "لائن چارٹ",
+    "bar_chart": "بار چارٹ",
+    "auth": "توثیق",
+    "signin": "سائن ان کریں",
+    "signup": "سائن اپ کریں"
+  },
+  "monthly_expense": {
+    "monthly_expense": "ماہانہ خرچہ",
+    "view_more": "مزید دیکھیں",
+    "delete": "حذف کریں۔"
+  },
+  "statistics": {
+    "statistics": "شماریات",
+    "target": "ہدف جو آپ نے ہر مہینے کے لیے مقرر کیا ہے۔"
+  },
+  "recent_expense": {
+    "recent_expense": "حالیہ اخراجات",
+    "filter": "فلٹر",
+    "see_all": "سب دیکھیں",
+    "product": "مصنوعات",
+    "price": "قیمت",
+    "category": "زمرہ"
+  },
+  "monthly_target": {
+    "monthly_target": "ماہانہ ہدف",
+    "target": "ہدف جو آپ نے ہر مہینے کے لیے مقرر کیا ہے۔",
+    "view": "مزید دیکھیں",
+    "delete": " حذف کریں۔",
+    "hold": "آپ آج PKR 3,287 خرچ کرتے ہیں، یہ پچھلے مہینے سے زیادہ ہے۔ پیسے پکڑو!",
+    "target_up": "ہدف",
+    "target_left": "پیسے رہ گئے۔",
+    "today": "آج"
+  },
+  "appside": {
+    "dashboard": "ڈیش بورڈ",
+    "items": "اشیاء",
+    "edit_goal": "اہداف میں ترمیم کریں",
+    "expense": "اخراجات",
+    "debt": "قرض",
+    "calender": "کیلنڈر"
+  },
+  "items": {
+    "heading": "گھریلو اخراجات کی اشیاء",
+    "groceries": "راشن",
+    "electricity_bill": "بجلی کا بل",
+    "water_bill": "پانی کا بل",
+    "internet": "انٹرنیٹ",
+    "rent": "کرایہ",
+    "gas_cylinder": "گیس سلنڈر",
+    "cleaning_supplies": "صفائی کا سامان",
+    "maintenance": "مرمت"
+  },
+  "edit_goals": {
+    "user_goal": "صارف کے اہداف",
+    "current_money": "موجودہ رقم",
+    "money_target": "ماہانہ ہدف",
+    "add": "شامل کریں",
+    "no_goal": "ابھی تک کوئی ہدف شامل نہیں کیا گیا",
+    "current": "موجودہ",
+    "target": "ہدف",
+    "other_goal": "دیگر گھریلو اہداف"
+  },
+  "Expense": {
+    "daily_expense": "روزانہ کے اخراجات",
+    "add": "خرچ شامل کریں",
+    "date": "تاریخ",
+    "item": "آئٹم",
+    "category": "زمرہ",
+    "amount": "رقم",
+    "no": "ابھی تک کوئی خرچ شامل نہیں کیا گیا۔",
+    "add_new": "نیا خرچ شامل کریں",
+    "cancel": "منسوخ کریں",
+    "add_btn": "خرچ شامل کریں",
+    "recent_month": "اس مہینے کے حالیہ اخراجات",
+    "no_recent": "کوئی حالیہ خرچ نہیں",
+    "month": "اس مہینے",
+    "N": "دستیاب نہیں"
+  }
 }
